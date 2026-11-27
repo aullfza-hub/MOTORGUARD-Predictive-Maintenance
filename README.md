@@ -105,25 +105,37 @@ Therefore, MOTORGUARD is a proof-of-concept IIoT monitoring and anomaly detectio
 
 ## 7. Project Structure
 
-```text
 project-01-predictive-maintenance/
-├── Data/
-│   ├── motor_vibration.csv
-│   └── live_vibration.csv
-├── Docs/
+│
+├── data/
+│   ├── live_vibration.csv
+│   └── motor_vibration.csv
+│
+├── docs/
+│   ├── architecture.md
+│   ├── system-testing.md
+│   └── screenshots/
+│       ├── 01-overview.png
+│       ├── 02-vibration-analysis.png
+│       ├── 03-Anomaly-Detection.png
+│       ├── 04-Dataset.png
+│       └── 05-Live-Monitoring.png
+│
 ├── outputs/
-│   ├── vibration_comparison.png
+│   ├── anomaly_detection_results.csv
 │   ├── feature_comparison.csv
-│   └── anomaly_detection_results.csv
-├── SRC/
-│   ├── generate_data.py
+│   └── vibration_comparison.png
+│
+├── src/
 │   ├── analyze_vibration.py
-│   ├── detect_anomaly.py
 │   ├── dashboard.py
-│   ├── mqtt_receiver.py
-│   └── live_dashboard.py
+│   ├── detect_anomaly.py
+│   ├── generate_data.py
+│   ├── live_dashboard.py
+│   └── mqtt_receiver.py
+│
+├── .gitignore
 └── README.md
-```
 
 ## 8. How to Run
 
@@ -168,34 +180,25 @@ The Wokwi ESP32 simulation must also be running to provide live MQTT telemetry.
 **Project Status:** Simulation-Based Prototype
 ## 10. Dashboard Screenshots
 
+
+## 10. Dashboard Screenshots
+
 ### 10.1 Overview
 
-![MOTORGUARD Overview](Docs/screenshots/01-overview.png)
-
-![MOTORGUARD Overview - Additional View](Docs/screenshots/01-overview.png%281%29.png)
-
-![MOTORGUARD Overview - Additional View 2](Docs/screenshots/01-overview.png%282%29.png)
+![MOTORGUARD Overview](docs/screenshots/01-overview.png)
 
 ### 10.2 Vibration Analysis
 
-![Vibration Analysis](Docs/screenshots/02-vibration-analysis.png)
-
-![Vibration Analysis - Additional View](Docs/screenshots/02-vibration-analysis.png%281%29.png)
+![Vibration Analysis](docs/screenshots/02-vibration-analysis.png)
 
 ### 10.3 Anomaly Detection
 
-![Anomaly Detection](Docs/screenshots/03-Anomaly-Detection.png)
-
-![Anomaly Detection - Additional View](Docs/screenshots/03-Anomaly-Detection.png%281%29.png)
+![Anomaly Detection](docs/screenshots/03-Anomaly-Detection.png)
 
 ### 10.4 Dataset
 
-![Dataset](Docs/screenshots/04-Dataset.png)
-
-![Dataset - Additional View](Docs/screenshots/04-Dataset.png%281%29.png)
+![Dataset](docs/screenshots/04-Dataset.png)
 
 ### 10.5 Live Monitoring
 
-![Live Monitoring](Docs/screenshots/05-Live-Monitoring.png)
-
-![Live Monitoring - Additional View](Docs/screenshots/05-Live-Monitoring.png%281%29.png)
+![Live Monitoring](docs/screenshots/05-Live-Monitoring.png)
